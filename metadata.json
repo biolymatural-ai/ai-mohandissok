@@ -1,0 +1,8 @@
+{
+  "name": "render-mohandissok",
+  "description": "برنامج يسهل تعقيدات الهندسة المعمارية والتصاميم وفق قواعد الهندسة . ومساعد في توليد أفكار معمارية تستجيب لأحدث المعايير الهندسية",
+  "permissions": [],
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
